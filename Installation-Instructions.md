@@ -9,7 +9,7 @@ https://github.com/lil2kki/Menu-Background/releases/tag/1.1.3
 3. After downloading the required mods, download the latest release of this mod (go to the releases section of this repository), and install that mod.
 4. We're done! However, we need some tinkering...
 # Configuring (Main menu background)
-1. Download this image (image by Seamless Pixels, modified by me): <br/>
+1. Download this image (image by Amini Allight, modified by me): <br/>
 ![Catbox is probably down or you have bad internet](https://files.catbox.moe/40xz5z.png)
 2. Click on the Geode button (on the main menu), click on the "Main Menu Background" mod, and then click on the view button (screenshot: ![Catbox is probably down or you have bad internet](https://files.catbox.moe/6d9ee0.png))
 3. A popup about the mod will appear. Click on the gear icon: <br/>
