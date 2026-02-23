@@ -1,22 +1,9 @@
+(MOCKUP OF 2.208 INSTRUCTIONS)
 # Installing the mod
 1. Before you download this mod, download the following mods first: <br/>
 https://geode-sdk.org/mods/geode.node-ids <br/>
 https://geode-sdk.org/mods/prevter.imageplus <br/>
-https://geode-sdk.org/mods/alphalaneous.happy_textures <br/>
-https://github.com/lil2kki/Die-Delete-Hazards/releases/tag/v1.1.0 <br/>
-https://github.com/lil2kki/Menu-Background/releases/tag/1.1.3 <br/>
-https://geode-sdk.org/mods/lr70.level-comments-widget
+https://github.com/oki333ed/HappyTextures/actions/runs/22289913930 (download the artifact. you must be logged in first, though)
 2. Then, install those mods by clicking on the document with plus button (in the Geode page) and selecting the .geode files of the dependent mods.
 3. After downloading the required mods, download the latest release of this mod (go to the releases section of this repository), and install that mod.
-4. We're done! However, we need some tinkering...
-# Configuring (Main menu background)
-1. Download this image (image by Amini Allight, modified by me): <br/>
-![Catbox is probably down or you have bad internet](https://files.catbox.moe/40xz5z.png)
-2. Click on the Geode button (on the main menu), click on the "Main Menu Background" mod, and then click on the view button (screenshot: ![Catbox is probably down or you have bad internet](https://files.catbox.moe/6d9ee0.png))
-3. A popup about the mod will appear. Click on the gear icon: <br/>
-![Catbox is probably down or you have bad internet](https://files.catbox.moe/kcbu3h.png)
-4. The mod's options will appear. Scroll down 'till you see the "Background Image File" option, and click on the tiny plus button (screenshot: ![Catbox is probably down or you have bad internet](https://files.catbox.moe/8k753u.png))
-5. A window will open asking you to choose a file. Choose the image you downloaded.
-6. Then, apply the settings, and close every dialog.
-7. Now, go back to the main menu!
-8. Enjoy! Have fun playing the mod!
+4. Enjoy! Have fun playing the mod! Do note that most mods haven't been ported to 2.208 yet.
