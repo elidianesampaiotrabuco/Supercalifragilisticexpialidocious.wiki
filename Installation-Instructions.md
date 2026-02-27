@@ -5,7 +5,8 @@ https://geode-sdk.org/mods/prevter.imageplus <br/>
 https://geode-sdk.org/mods/alphalaneous.happy_textures <br/>
 https://github.com/lil2kki/Die-Delete-Hazards/releases/tag/v1.1.0 <br/>
 https://github.com/lil2kki/Menu-Background/releases/tag/1.1.3 <br/>
-https://geode-sdk.org/mods/lr70.level-comments-widget
+https://geode-sdk.org/mods/lr70.level-comments-widget <br/>
+https://geode-sdk.org/mods/cgytrus.menu-shaders
 2. Then, install those mods by clicking on the document with plus button (in the Geode page) and selecting the .geode files of the dependent mods.
 3. After downloading the required mods, download the latest release of this mod (go to the releases section of this repository), and install that mod.
 4. We're done! However, we need some tinkering...
