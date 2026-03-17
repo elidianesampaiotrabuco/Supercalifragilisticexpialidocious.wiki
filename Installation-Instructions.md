@@ -12,6 +12,4 @@ https://geode-sdk.org/mods/alphalaneous.happy_textures
 3. Launch the game, click on the gear button, select Graphics and select Textures.
 4. Drag the texture pack you downloaded to the Applied section, then click on the Apply button.
 5. Now, close all open dialogs.
-6. Then, apply the settings, and close every dialog.
-7. Now, go back to the main menu!
-8. Enjoy! Have fun playing the mod!
+6. Enjoy! Have fun playing the mod!
