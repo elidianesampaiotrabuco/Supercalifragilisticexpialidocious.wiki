@@ -1,1 +1,1 @@
-Welcome to the wiki of the most **supercalifragilisticexpialidocious** GD mod!
+Welcome to the wiki for Hippopotomonstrosesquippedaliophobia!
